@@ -6,7 +6,8 @@ public class ContentEqualsExample {
         StringBuilder sb = new StringBuilder("Hello");
 
         System.out.println(str1.contentEquals(sb)); // true
-        System.out.println(str1.contentEquals("World")); // false
+        System.out.println(str1.contentEquals("World"));// false
+        System.out.println(str1);
     }
 }
 
